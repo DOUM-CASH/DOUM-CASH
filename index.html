@@ -1,0 +1,191 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOUM CASH – Paris Sportifs</title>
+  <meta name="description" content="DOUM CASH est une plateforme de paris sportifs en ligne. Interface professionnelle inspirée des bookmakers modernes. Sportsbook en cours d’intégration." />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0e0e0e;
+      color: #ffffff;
+    }
+    /* HEADER */
+    header {
+      background-color: #8b0000; /* Rouge Maroc */
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 25px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: bold;
+    }
+    header .actions a {
+      margin-left: 15px;
+      padding: 8px 15px;
+      background-color: #006400; /* Vert Maroc */
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 14px;
+    }/* LAYOUT */
+.main {
+  display: grid;
+  grid-template-columns: 220px 1fr 260px;
+  gap: 15px;
+  padding: 15px;
+}
+
+/* SIDEBAR SPORTS */
+.sidebar {
+  background-color: #151515;
+  border-radius: 6px;
+  padding: 15px;
+}
+.sidebar h3 {
+  margin-top: 0;
+  color: #006400;
+  font-size: 16px;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sidebar li {
+  padding: 8px 5px;
+  border-bottom: 1px solid #2a2a2a;
+  font-size: 14px;
+}
+
+/* CONTENT CENTER */
+.content {
+  background-color: #151515;
+  border-radius: 6px;
+  padding: 15px;
+}
+.content h2 {
+  margin-top: 0;
+  font-size: 18px;
+  color: #006400;
+}
+.match {
+  display: grid;
+  grid-template-columns: 1fr 80px 80px;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  background-color: #1f1f1f;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+.odd {
+  background-color: #006400;
+  text-align: center;
+  padding: 6px 0;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+/* RIGHT COLUMN */
+.right {
+  background-color: #151515;
+  border-radius: 6px;
+  padding: 15px;
+  font-size: 14px;
+}
+.right h3 {
+  margin-top: 0;
+  color: #006400;
+  font-size: 16px;
+}
+
+footer {
+  background-color: #050505;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+  /* ANIMATIONS LÉGÈRES */
+header, .sidebar, .content, .right {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.sidebar li {
+  transition: background-color 0.3s ease, padding-left 0.3s ease;
+}
+.sidebar li:hover {
+  background-color: #1f1f1f;
+  padding-left: 10px;
+  cursor: pointer;
+}
+
+.actions a {
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.actions a:hover {
+  transform: scale(1.05);
+  background-color: #008000;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+  </style>
+</head>
+<body><header>
+  <h1>DOUM CASH</h1>
+  <div class="actions">
+    <a href="#">Connexion</a>
+    <a href="#">Inscription</a>
+  </div>
+</header><div class="main" style="grid-template-columns: 1fr;">  <!-- BANNIÈRE PRINCIPALE -->  <section class="content" style="margin-bottom:15px;">
+    <h2>DOUM CASH – Paris sportifs & e‑gaming</h2>
+    <p><strong>DOUM CASH</strong> est un projet africain de paris sportifs et de jeux en ligne, créé avec l’ambition de devenir une plateforme de référence sur le continent.</p>
+    <p>Notre objectif est de proposer une expérience simple, fiable et accessible, tout en bâtissant une marque forte capable de s’imposer durablement sur le marché africain du e‑gaming.</p>
+    <p>DOUM CASH mise sur la confiance, la transparence et des solutions adaptées aux réalités locales pour fédérer une large communauté de joueurs.</p>
+  </section>  <!-- MENU SPORTS (STYLE MOBILE BET) -->  <section class="content">
+    <h2>Sports disponibles</h2>
+    <div style="display:grid; grid-template-columns: repeat(auto-fit,minmax(120px,1fr)); gap:10px; margin-top:10px;">
+      <div class="odd">Football</div>
+      <div class="odd">Basketball</div>
+      <div class="odd">Tennis</div>
+      <div class="odd">eSports</div>
+      <div class="odd">Jeux virtuels</div>
+      <div class="odd">Autres sports à venir</div>
+    </div>
+  </section>  <!-- DESCRIPTION PROJET -->  <section class="content" style="margin-top:15px;">
+    <h2>À propos du projet</h2>
+    <p><strong>DOUM CASH</strong> est un projet de plateforme de jeux et paris sportifs en ligne conçu pour conquérir le marché africain du e‑gaming.</p>
+    <p>La plateforme proposera une expérience fluide sur mobile et ordinateur, avec un système sécurisé de gestion des comptes joueurs.</p><h2>Systèmes de paiement</h2>
+<ul style="line-height:1.8;">
+  <li>Mobile Money (Orange Money, MTN MoMo, Moov Money, etc.)</li>
+  <li>Cartes bancaires</li>
+  <li>Solutions de paiement locales et internationales</li>
+</ul>
+
+<p>Les dépôts et retraits seront simples, rapides et adaptés aux réalités africaines.</p>
+
+  </section>  <!-- INFOS CONTACT -->  <section class="content" style="margin-top:15px;">
+    <h2>Informations & Contact</h2>
+    <p><strong>Email :</strong> contact.doucash@gmail.com</p>
+    <p><strong>Téléphones :</strong><br>+225 07 48 00 05 10<br>+225 05 54 82 68 96</p>
+  </section></div><footer>
+  <p>© 2025 DOUM CASH. Tous droits réservés.</p>
+</footer></body>
+</html>
